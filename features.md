@@ -12,11 +12,13 @@ here are the features we are going to add
 
 ## Events
 * * change from table
+* * horizontal tile
 
 ## Blogs 
 * * change from table
 * * date time select
 * * make blogs look good
+* * vertical style
 
 # Teams
 request to join a team, only person who can approve is the one who made the group
