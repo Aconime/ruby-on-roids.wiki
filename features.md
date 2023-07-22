@@ -1,4 +1,7 @@
 here are the features we are going to add
+# home
+* most recent events
+* most popular blogs
 
 # User Account
 * dashboard -> rename to profile
@@ -19,6 +22,7 @@ here are the features we are going to add
 * * date time select
 * * make blogs look good
 * * vertical style
+* * add view_count
 
 # Teams
 request to join a team, only person who can approve is the one who made the group
