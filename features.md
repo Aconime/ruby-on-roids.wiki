@@ -33,3 +33,6 @@ team creator can approve or remove -> access management / variable permissions
 
 # Considerations
 Should we display teams if user is not logged in?
+
+# login
+* improve login and registration
